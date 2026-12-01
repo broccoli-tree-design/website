@@ -56,6 +56,8 @@
     --green-600: #476f33; /* light-theme accent */
     --green-500: #609546; /* the logo; any graphic that sits on both grounds */
     --green-300: #a8cf8a; /* dark-theme accent, text selection */
+    --green-200: #c9e4b2; /* soft sage: text on dark; fill only on light */
+    --green-100: #e4f1d6; /* pale mint: text on dark; tint only on light */
     --neutral-700: #3c4a3f; /* light-theme muted text */
     --neutral-200: #d7dccb; /* dark-theme muted text */
     --neutral-100: #f6f5e5; /* light ground, dark ink, eye white */
